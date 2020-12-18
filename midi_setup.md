@@ -14,13 +14,14 @@ Configuring Sync is outside the scope of this manual, but if you want Ableton to
 
 ![MIDI Track configuration](images/midi_track.png)
 
-We're going to receive information from the NDLR on channel 14 and send control
-settings on channel 15. The device is configured like this by default, but you
+We're going to receive information from the NDLR on USB Port 1, Channel 14 and send control
+settings on USB Port 1, Channel 15. The device is configured like this by default, but you
 can change the port and channel in the "NDLR Panel" [Retrieve section](ndlr_retrieve).
 
 Both these channels are totally separate from your "music" MIDI channels, ie
 the ones used for the Pad, Drone and Motifs. I recommend you maintain this
-isolation between notes and CCs, if only to avoid confusion.
+isolation between notes and CCs, if only to avoid confusion and possibly
+exciting loops/repeats.
 
 Make sure you've set the track to Monitor In-bound MIDI traffic. Otherwise we
 won't be able to retrieve information from the NDLR.
