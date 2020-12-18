@@ -25,3 +25,5 @@ exciting loops/repeats.
 
 Make sure you've set the track to Monitor In-bound MIDI traffic. Otherwise we
 won't be able to retrieve information from the NDLR.
+
+Now we're going to [connect the device](device_connection) to this track
