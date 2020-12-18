@@ -4,12 +4,12 @@ The Max4Live device (henceforth "the device") needs to speak to the NDLR and rec
 
 In Ableton, first check that your NDLR can be seen. Go to Preferences, Link MIDI and ensure that the NDLR appears in the Input and Output sections.
 
-[Ableton MIDI Configuration](images/ableton_midi_config.png)
+![Ableton MIDI Configuration](images/ableton_midi_config.png)
 
 Close the Preferences window, then make sure you're in Session View.
 
 Create or select an empty MIDI track, then configure MIDI From and To as shown below:
 
-[MIDI Track configuration](images/midi_track.png)
+![MIDI Track configuration](images/midi_track.png)
 
 Create or select an empty MIDI track in session view.
