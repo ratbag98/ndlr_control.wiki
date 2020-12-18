@@ -7,4 +7,5 @@
 !_TAG_PROGRAM_NAME	Universal Ctags	/Derived from Exuberant Ctags/
 !_TAG_PROGRAM_URL	https://ctags.io/	/official site/
 !_TAG_PROGRAM_VERSION	0.0.0	/86bdb84/
+Device Connection	device_connection.md	/^# Device Connection$/;"	c
 MIDI setup	midi_setup.md	/^# MIDI setup$/;"	c
